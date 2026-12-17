@@ -23,8 +23,8 @@ cask "splitlane" do
   # These two lines are rewritten on every release by the CI workflow.
   # The placeholders keep the file syntactically valid (so `brew style`
   # passes in CI) and flag that a human-edited version is stale.
-  version "0.6.2"
-  sha256 "449dd002bfdb5e979585726ca76a00ce80beb438e3d4dd78c2bbd22fb5981a31"
+  version "0.6.3"
+  sha256 "e10b12d6cdcfd5f2cda5e7c83607cc8c0a25202183a37639274d711d991344b9"
 
   url "https://github.com/ivkan/splitlane/releases/download/v#{version}/splitlane-#{version}-aarch64-apple-darwin.dmg"
 
